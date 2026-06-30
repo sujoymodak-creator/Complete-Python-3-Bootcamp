@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Placeholder brand colors — replace once the logo/brand palette is provided. -->
+    <color name="brand_primary">#7A1F2B</color>
+    <color name="brand_primary_dark">#591620</color>
+    <color name="splash_background">#FFFFFF</color>
+    <color name="status_bar">#7A1F2B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

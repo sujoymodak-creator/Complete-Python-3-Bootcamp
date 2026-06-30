@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder splash icon — replace with the real logo once provided. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <path
+        android:fillColor="#7A1F2B"
+        android:pathData="M80,10 A70,70 0 1,1 79.9,10 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,40 L55,120 L85,120 C100,120 110,110 110,96 C110,86 104,79 96,76 C102,73 107,66 107,57 C107,44 97,40 83,40 Z M70,53 L82,53 C89,53 92,56 92,61 C92,66 89,69 82,69 L70,69 Z M70,82 L84,82 C92,82 95,86 95,93 C95,100 92,104 84,104 L70,104 Z" />
+</vector>

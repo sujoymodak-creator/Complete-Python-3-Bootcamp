@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All access goes through Cloud Functions using the Admin SDK, which bypasses these
+    // rules. The app and the public never talk to Firestore directly, so deny everything.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

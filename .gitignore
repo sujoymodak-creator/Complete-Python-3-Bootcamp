@@ -1,0 +1,27 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+app/release/
+*.keystore
+*.jks
+
+# Firebase
+functions/node_modules/
+functions/.env
+functions/.env.*
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Firebase client config is not secret, but keep it out of source control by default
+# since it's environment-specific; remove this line if you want to commit it.
+google-services.json
+app/google-services.json

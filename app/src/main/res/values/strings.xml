@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BongTrendz</string>
+    <string name="notification_channel_id">bongtrendz_general</string>
+    <string name="notification_channel_name">BongTrendz</string>
+    <string name="notification_channel_description">Order updates and offers from BongTrendz</string>
+    <string name="error_title">You\'re offline</string>
+    <string name="error_message">Couldn\'t reach BongTrendz. Check your connection and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="no_upi_app">No UPI app found to complete this payment.</string>
+</resources>
